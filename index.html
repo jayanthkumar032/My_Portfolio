@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jayanth Kumar - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="particles" id="particles"></div>
+    
+    <header>
+        <div class="container">
+            <div class="logo">Jayanth Kumar</div>
+            <div class="tagline">Full Stack Developer | AI Enthusiast | Problem Solver</div>
+            <nav>
+                <button class="nav-btn active" onclick="showSection('projects')">Projects</button>
+                <button class="nav-btn" onclick="showSection('about')">About</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <!-- Projects Section -->
+            <section id="projects" class="section active">
+                <div class="projects-grid">
+                    <!-- DeepSeek PDF Chatbot -->
+                    <div class="project-card" onclick="showProjectDetails('deepseek-pdf')">
+                        <div class="project-icon">🤖</div>
+                        <h3 class="project-title">DeepSeek PDF Chatbot</h3>
+                        <p class="project-description">
+                            Developed a conversational chatbot that answers questions from PDFs using vector search for semantic understanding. Includes conversational memory for context-aware responses and live streaming for real-time answers. The Gradio interface allows easy interaction with uploaded documents.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Ollama</span>
+                            <span class="tech-tag">LangChain</span>
+                            <span class="tech-tag">Gradio</span>
+                            <span class="tech-tag">DeepSeek AI</span>
+                            <span class="tech-tag">Vector Search</span>
+                            <span class="tech-tag">NLP</span>
+                            <span class="tech-tag">Streaming Output</span>
+                            <span class="tech-tag">PDF Loader</span>
+                            <span class="tech-tag">PDF Embedding</span>
+                        </div>
+                        <div class="project-status status-completed">Completed</div>
+                    </div>
+
+                    <!-- Weather Forecasting -->
+                    <div class="project-card" onclick="showProjectDetails('weather-forecast')">
+                        <div class="project-icon">🌤️</div>
+                        <h3 class="project-title">Weather Forecasting System</h3>
+                        <p class="project-description">
+                            A web app that provides real-time weather data and forecasts from external APIs.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Streamlit</span>
+                            <span class="tech-tag">Weather API Integration</span>
+                            <span class="tech-tag">Data Visualization</span>
+                            <span class="tech-tag">FastAPI</span>
+                            <span class="tech-tag">JWT</span>
+                            <span class="tech-tag">Google OAuth</span>
+                        </div>
+                        <div class="project-status status-completed">Completed</div>
+                    </div>
+
+                    <!-- Finance Chatbot -->
+                    <div class="project-card" onclick="showProjectDetails('finance-chatbot')">
+                        <div class="project-icon">💰</div>
+                        <h3 class="project-title">Finance Chatbot</h3>
+                        <p class="project-description">
+                            Created a finance-focused conversational chatbot that provides insights and answers to financial queries. Leverages NLP to understand user questions and deliver accurate responses. The FastAPI backend allows seamless API integration for querying financial data.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">HuggingFace Transformers</span>
+                            <span class="tech-tag">NLP</span>
+                            <span class="tech-tag">Fine-Tuning</span>
+                        </div>
+                        <div class="project-status status-completed">Completed</div>
+                    </div>
+
+                    <!-- Poem Translator -->
+                    <div class="project-card" onclick="showProjectDetails('poem-translator')">
+                        <div class="project-icon">📝</div>
+                        <h3 class="project-title">Poem Translator</h3>
+                        <p class="project-description">
+                            AI-powered poem generation and translation app using Ollama Gemma 2 and LangChain. Users provide a prompt and select a target language. The app streams the poem in English and outputs the translation.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Ollama (Gemma 2)</span>
+                            <span class="tech-tag">LangChain</span>
+                            <span class="tech-tag">NLP</span>
+                            <span class="tech-tag">Streamlit</span>
+                        </div>
+                        <div class="project-status status-completed">Completed</div>
+                    </div>
+
+                    <!-- Agentic AutoML -->
+                    <div class="project-card" onclick="showProjectDetails('agentic-automl')">
+                        <div class="project-icon">🧠</div>
+                        <h3 class="project-title">Agentic AutoML</h3>
+                        <p class="project-description">
+                            Multi-domain automated ML/DL agent that selects, trains, and deploys models with minimal user input. Currently in progress.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">CrewAI</span>
+                            <span class="tech-tag">Vector DB</span>
+                            <span class="tech-tag">ML/DL</span>
+                            <span class="tech-tag">Automation</span>
+                        </div>
+                        <div class="project-status status-ongoing">Ongoing</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DeepSeek PDF Chatbot Details -->
+            <section id="deepseek-pdf-details" class="section">
+                <div class="project-details">
+                    <button class="back-btn" onclick="showSection('projects')">← Back to Projects</button>
+                    
+                    <div class="project-header">
+                        <h1>DeepSeek PDF Chatbot</h1>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Ollama</span>
+                            <span class="tech-tag">LangChain</span>
+                            <span class="tech-tag">Gradio</span>
+                            <span class="tech-tag">DeepSeek AI</span>
+                            <span class="tech-tag">Vector Search</span>
+                            <span class="tech-tag">NLP</span>
+                            <span class="tech-tag">Streaming Output</span>
+                            <span class="tech-tag">PDF Loader</span>
+                            <span class="tech-tag">PDF Embedding</span>
+                        </div>
+                    </div>
+
+                    <div class="project-section">
+                        <h3>🎯 Project Overview</h3>
+                        <p>
+                            DeepSeek PDF Chatbot allows users to upload PDF documents and perform semantic search or ask questions using natural language.
+                            The bot uses vector embeddings to find contextually relevant answers instantly.
+                        </p>
+                    </div>
+
+                    <div class="project-section">
+                        <h3>✨ Key Features</h3>
+                        <ul>
+                            <li>User gives prompts about Deep Learning concepts</li>
+                            <li>Semantic search using vector embeddings</li>
+                            <li>Natural language question answering</li>
+                            <li>Context-aware conversation history</li>
+                            <li>Gradio interactive interface</li>
+                            <li>Supports multiple PDFs simultaneously</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-section">
+                        <h3>🛠️ Technical Implementation</h3>
+                        <ul>
+                            <li><strong>AI Model:</strong> DeepSeek embeddings for semantic search</li>
+                            <li><strong>Vector Database:</strong> Chroma for fast similarity search</li>
+                            <li><strong>Text Processing:</strong> PDF parsing with PyPDFLoader</li>
+                            <li><strong>Frontend:</strong> Gradio web interface</li>
+                            <li><strong>Backend:</strong> Python processing pipeline</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-section">
+                        <h3>🎯 Use Cases</h3>
+                        <ul>
+                            <li>Detailed explanation of Deep Learning concepts</li>
+                            <li>Solve doubts related to AI and ML</li>
+                            <li>Help to understand complex research papers</li>
+                        </ul>
+                    </div>
+
+                    <a href="https://github.com/jayanthkumar032/DeepSeek-PDF-Chatbot-with-Vector-Search" class="github-link" target="_blank">
+                        📂 View on GitHub
+                    </a>
+                </div>
+            </section>
+
+            <!-- Weather Forecasting Details -->
+            <section id="weather-forecast-details" class="section">
+                <div class="project-details">
+                    <button class="back-btn" onclick="showSection('projects')">← Back to Projects</button>
+                    
+                    <div class="project-header">
+                        <h1>Weather Forecasting System</h1>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Streamlit</span>
+                            <span class="tech-tag">Weather API Integration</span>
+                            <span class="tech-tag">Data Visualization</span>
+                            <span class="tech-tag">FastAPI</span>
+                            <span class="tech-tag">JWT</span>
+                            <span class="tech-tag">Google OAuth</span>
+                        </div>
+                    </div>
+
+                    <div class="project-section">
+                        <h3>🎯 Project Overview</h3>
+                        <p>
+                            This system fetches real-time weather data from APIs. Users can view weather predictions for multiple locations.
+                        </p>
+                    </div>
+
+                    <div class="project-section">
+                        <h3>✨ Key Features</h3>
+                        <ul>
+                            <li>Real-time weather data retrieval</li>
+                            <li>Interactive data visualization of weather trends</li>
+                            <li>Historical weather analysis</li>
+                            <li>Location-specific forecasts</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-section">
+                        <h3>🛠️ Technical Implementation</h3>
+                        <ul>
+                            <li><strong>Data Sources:</strong> OpenWeatherMap API, WeatherAPI</li>
+                            <li><strong>Visualization:</strong> Plotly / Matplotlib charts</li>
+                            <li><strong>Backend:</strong> FastAPI</li>
+                            <li><strong>Frontend:</strong> HTML, CSS, JS (Streamlit optional)</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-section">
+                        <h3>📊 Use Cases</h3>
+                        <ul>
+                            <li>Daily and weekly weather forecast</li>
+                            <li>Temperature, humidity, and precipitation trends</li>
+                            <li>Weather-based planning for agriculture or events</li>
+                        </ul>
+                    </div>
+
+                    <a href="https://github.com/jayanthkumar032/Weather-Forcasting" class="github-link" target="_blank">
+                        📂 View on GitHub
+                    </a>
+                </div>
+            </section>
+
+            <!-- Finance Chatbot Details -->
+            <section id="finance-chatbot-details" class="section">
+                <div class="project-details">
+                    <button class="back-btn" onclick="showSection('projects')">← Back to Projects</button>
+
+                    <div class="project-header">
+                        <h1>Finance Chatbot</h1>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">HuggingFace Transformers</span>
+                            <span class="tech-tag">NLP</span>
+                            <span class="tech-tag">Fine-Tuning</span>
+                        </div>
+                    </div>
+
+                    <div class="project-section">
+                        <h3>🎯 Project Overview</h3>
+                        <p>
+                            AI chatbot that helps users interact with financial data, get stock analysis, portfolio recommendations, 
+                            and personalized insights using natural language queries.
+                        </p>
+                    </div>
+
+                    <div class="project-section">
+                        <h3>✨ Key Features</h3>
+                        <ul>
+                            <li>Answer stock market queries in natural language</li>
+                            <li>Portfolio performance analysis</li>
+                            <li>Financial recommendation generation</li>
+                            <li>Context-aware chat history</li>
+                            <li>Vector search for fast and accurate results</li>
+                            <li>FastAPI backend for scalable requests</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-section">
+                        <h3>🛠️ Technical Implementation</h3>
+                        <ul>
+                            <li><strong>AI Model:</strong> NLP-based chatbot engine</li>
+                            <li><strong>Vector Database:</strong> Semantic search for financial data</li>
+                            <li><strong>Backend:</strong> FastAPI</li>
+                            <li><strong>Frontend:</strong> Streamlit / web UI</li>
+                            <li><strong>Data Sources:</strong> Real-time stock market APIs</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-section">
+                        <h3>📈 Use Cases</h3>
+                        <ul>
+                            <li>Real-time stock Q&A</li>
+                            <li>Portfolio tracking and insights</li>
+                            <li>Investment recommendation assistant</li>
+                            <li>Financial education and advisory tool</li>
+                        </ul>
+                    </div>
+
+                    <a href="https://github.com/jayanthkumar032/finance_chatbot" class="github-link" target="_blank">
+                        📂 View on GitHub
+                    </a>
+                </div>
+            </section>
+
+            <!-- Poem Translator Details -->
+            <section id="poem-translator-details" class="section">
+                <div class="project-details">
+                    <button class="back-btn" onclick="showSection('projects')">← Back to Projects</button>
+                    <div class="project-header">
+                        <h1>Poem Translator</h1>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Ollama (Gemma 2)</span>
+                            <span class="tech-tag">LangChain</span>
+                            <span class="tech-tag">NLP</span>
+                            <span class="tech-tag">Streamlit</span>
+                        </div>
+                    </div>
+
+                    <div class="project-section">
+                        <h3>🎯 Project Overview</h3>
+                        <p>
+                            Generates poems in English from user prompts and translates them into selected languages using AI. It streams the poem in real-time for better interactivity.
+                        </p>
+                    </div>
+
+                    <div class="project-section">
+                        <h3>✨ Key Features</h3>
+                        <ul>
+                            <li>User provides prompt and selects output language</li>
+                            <li>Real-time streaming of poem generation</li>
+                            <li>High-quality translation using AI</li>
+                            <li>Interactive and user-friendly Streamlit interface</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-section">
+                        <h3>🛠️ Technical Implementation</h3>
+                        <ul>
+                            <li>Ollama Gemma 2 for AI text generation</li>
+                            <li>LangChain for prompt management and agent orchestration</li>
+                            <li>Streamlit for frontend</li>
+                            <li>Python backend processing</li>
+                        </ul>
+                    </div>
+
+                    <a href="YOUR_POEM_TRANSLATOR_GITHUB_LINK" class="github-link" target="_blank">
+                        📂 View on GitHub
+                    </a>
+                </div>
+            </section>
+
+            <!-- Agentic AutoML Details -->
+            <section id="agentic-automl-details" class="section">
+                <div class="project-details">
+                    <button class="back-btn" onclick="showSection('projects')">← Back to Projects</button>
+                    <div class="project-header">
+                        <h1>Agentic AutoML</h1>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">CrewAI</span>
+                            <span class="tech-tag">Vector DB</span>
+                            <span class="tech-tag">ML/DL</span>
+                            <span class="tech-tag">Automation</span>
+                        </div>
+                    </div>
+
+                    <div class="project-section">
+                        <h3>🎯 Project Overview</h3>
+                        <p>
+                            A unified AI agent for multi-domain automated machine learning and deep learning. It selects, trains, and evaluates candidate models automatically based on the input data.
+                        </p>
+                    </div>
+
+                    <div class="project-section">
+                        <h3>✨ Key Features</h3>
+                        <ul>
+                            <li>Automated model selection for ML and DL tasks</li>
+                            <li>Multi-domain support: tabular, image, text, audio</li>
+                            <li>End-to-end pipeline from data preprocessing to deployment</li>
+                            <li>Candidate model evaluation and ranking</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-section">
+                        <h3>🛠️ Technical Implementation</h3>
+                        <ul>
+                            <li>CrewAI for agent orchestration</li>
+                            <li>Vector databases for feature and metadata management</li>
+                            <li>MLflow and Optuna for experiment tracking and hyperparameter optimization</li>
+                            <li>Python backend for model pipelines</li>
+                        </ul>
+                    </div>
+
+                    <a href="YOUR_AGENTIC_AUTOML_GITHUB_LINK" class="github-link" target="_blank">
+                        📂 View on GitHub
+                    </a>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section id="about" class="section">
+                <div class="about-content">
+                    <h2>About Me</h2>
+                    <p style="text-align: justify;">
+                        Hello! I'm Jayanth Kumar, a passionate Full Stack Developer and AI enthusiast focused on building intelligent, real-world solutions. I specialize in combining modern web technologies with artificial intelligence to create applications that are both functional and innovative. I have hands-on experience developing AI-powered chatbots, automated document analysis tools, and comprehensive web applications with interactive dashboards and real-time data integration. I thrive on solving complex problems and constantly exploring new technologies in AI, machine learning, and cloud development.<br>
+
+                        Technical Skills:<br>
+                        Programming Languages: Python, JavaScript, HTML, CSS<br>
+                        Web & Backend Frameworks: Django, FastAPI, Gradio, JWT, Streamlit<br>
+                        Databases: PostgreSQL, MongoDB, SQL<br>
+                        AI/ML & NLP: Deep Learning, NLP, Machine Learning, HuggingFace Tools, AutoML<br>
+                        Tools & Libraries: Pandas, NumPy, Matplotlib, PyTorch, Scikit-Learn, Transformers, LoRA, Optuna, MLflow, Ray<br>
+                        Other Skills: Cloud integration, API development, real-time data handling<br>
+
+                        Whether designing vector-based search chatbots, implementing real-time weather forecasting systems, or creating financial assistant tools, I focus on delivering scalable, efficient, and impactful solutions. Outside of coding, I enjoy keeping up with the latest AI trends, experimenting with new programming tools, and sharing knowledge with the developer community. My goal is to continue pushing the boundaries of technology while creating high-quality projects that make a tangible impact.<br>
+                    </p>
+                    <br>
+                    <p>
+                        With experience in Python, machine learning, web development, and AI integration, I'm always 
+                        exploring new technologies and pushing the boundaries of what's possible in software development.
+                    </p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
